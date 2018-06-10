@@ -8,9 +8,11 @@ For contributing to this KB, you need to be one of the `Community` team members 
 
 ## 2. Add a new page
 Once the following button is visible to you as follows, you can create a new page or modify an existing one to suit your report your findings.
-(image here)
+
+![Add new wiki page](https://github.com/IOStream-OpenEnd/knowledgeBase/blob/master/assets/Contributing%20to%20KB/add_new_page_wiki.png)
 
 Once, the page is written to or modified, you would want to add an "Edit Message" and save the page.
+![Github edit message for wikis](https://github.com/IOStream-OpenEnd/knowledgeBase/blob/master/assets/Contributing%20to%20KB/github_edit_messages.PNG)
 
 If your page needs some images to be added, read the following article:
 [Adding images to Wiki - Github](https://help.github.com/articles/adding-images-to-wikis/).
